@@ -1,4 +1,3 @@
-# Welcome to the GrFNN Toolbox 1.0 wiki!
 ## Gradient frequency neural networks ...
 ... or GrFNNs for short, are 1-dimensional networks of nonlinear oscillators, tuned to different natural frequencies. Such networks are conceptually similar to banks of band-pass filters, except that the resonators are nonlinear rather than linear. Oscillators are organized by their natural frequency, from lowest to highest, and stimulated with time-varying acoustic signals. GrFNNs have relevance as models of active cochlear responses, auditory brainstem physiology, auditory cortical physiology, pitch perception, tonality perception, dynamic attending and rhythm perception.
 
